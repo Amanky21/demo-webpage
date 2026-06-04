@@ -1,6 +1,8 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+
 }
 
 /* Navigation */
@@ -23,7 +25,7 @@ body {
     font-size: 28px;
     font-weight: bold;
     margin-right: 20px;
-    color: lightgreen;
+    color: green;
 }
 
 .topmenu a {
@@ -88,4 +90,21 @@ section {
     color: gray;
     font-size: 14px;
     line-height: 1.6;
+}
+
+/* Next Page Section */
+
+.nextpage {
+    margin-top: 50px;
+    padding: 30px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+}
+
+.secondpage {
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 50px auto;
+    max-width: 800px;
 }
